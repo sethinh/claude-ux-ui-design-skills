@@ -1,0 +1,8 @@
+{
+  "name": "sethinh-skills",
+  "owner": { "name": "sethinh" },
+  "metadata": { "description": "Bộ skill thiết kế cá nhân (bản sao có ghi nguồn)" },
+  "plugins": [
+    { "name": "understand-anything", "source": "./plugins/understand-anything" }
+  ]
+}
